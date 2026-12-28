@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="cyanGrad_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A00"/>
+      <stop offset="100%" stop-color="#FF4D00"/>
+    </linearGradient>
+  </defs>
+  
+  <g id="filasync-icon">
+    <!-- Outer Spool Flange -->
+    <circle cx="256" cy="256" r="154" fill="none" stroke="#1E293B" stroke-width="22"/>
+    <!-- Filament Windings (Concentric Rings) -->
+    <circle cx="256" cy="256" r="122" fill="none" stroke="url(#orangeGrad_light)" stroke-width="16" stroke-dasharray="165 45" stroke-linecap="round"/>
+    <circle cx="256" cy="256" r="96" fill="none" stroke="url(#cyanGrad_light)" stroke-width="14" stroke-dasharray="130 40" stroke-linecap="round" transform="rotate(40 256 256)"/>
+    <!-- Inner Spool Hub -->
+    <circle cx="256" cy="256" r="64" fill="none" stroke="#334155" stroke-width="14"/>
+    <!-- Sync Arrows Inside Hub -->
+    <path d="M 232,244 A 28,28 0 0,1 280,242" fill="none" stroke="url(#cyanGrad_light)" stroke-width="11" stroke-linecap="round"/>
+    <polygon points="284,228 292,250 270,248" fill="#2563EB"/>
+    <path d="M 280,268 A 28,28 0 0,1 232,270" fill="none" stroke="url(#orangeGrad_light)" stroke-width="11" stroke-linecap="round"/>
+    <polygon points="228,284 220,262 242,264" fill="#FF4D00"/>
+    <!-- Filament Strand Feeding Out Top-Right -->
+    <path d="M 358,158 C 395,120 425,115 458,115" fill="none" stroke="url(#orangeGrad_light)" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="458" cy="115" r="10" fill="#FF4D00"/>
+  </g>
+</svg>

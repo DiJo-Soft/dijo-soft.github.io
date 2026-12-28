@@ -1,10 +1,228 @@
 <!DOCTYPE html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DiJo-Soft</title><link rel="stylesheet" href="stile.css"></head>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DiJo-Soft — programmi che tengono i tuoi dati a casa tua</title>
+<meta name="description" content="DiJo-Soft sviluppa programmi in cui i dati restano sui tuoi dispositivi: Gestione Magazzino, FilaSync, Kripta e Kura.">
+<link rel="icon" href="img/DiJo-Soft-favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://dijo-soft.github.io/en/">
+<link rel="stylesheet" href="sito.css">
+</head>
 <body>
-<h1>DiJo-Soft</h1>
-<p>Software by DiJo-Soft.</p>
-<ul><li><a href="kripta/">Kripta</a> — password manager / gestore di password</li></ul>
-<p><a href="sostieni/">Support DiJo-Soft / Sostieni DiJo-Soft</a></p>
+<header class="testata">
+  <div class="contenitore">
+    <a class="marchio" href="./"><img src="img/DiJo-Soft-logo.svg" alt="DiJo-Soft"></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#app">Le app</a>
+      <a href="sostieni/">Sostieni</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="apertura">
+  <div class="contenitore">
+    <h1>Programmi che tengono i tuoi dati a casa tua.</h1>
+    <img class="simbolo" src="img/DiJo-Soft-logo.svg" alt="">
+    <p class="sotto">DiJo-Soft fa software per ditte, appassionati e famiglie. Niente server nostri, niente account
+      obbligatori, niente pubblicità: i dati stanno sul tuo Raspberry, sul tuo PC o sul tuo telefono.</p>
+    <div class="dove" id="app">
+      <a href="#magazzino"><span class="nome"><img src="img/magazzino.svg" alt="">Gestione Magazzino</span>
+        <span class="luogo">Sul Raspberry della ditta, in ufficio</span></a>
+      <a href="#filasync"><span class="nome"><img src="img/filasync.svg" alt="">FilaSync</span>
+        <span class="luogo">Sul tuo PC Windows</span></a>
+      <a href="#kripta"><span class="nome"><img src="img/kripta.svg" alt="">Kripta</span>
+        <span class="luogo">Sui tuoi dispositivi, cifrati</span></a>
+      <a href="#kura"><span class="nome"><img src="img/kura.svg" alt="">Kura</span>
+        <span class="luogo">Sul tuo telefono, cifrati</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="magazzino" style="--colore:#1f5fbf">
+  <div class="contenitore">
+    <div class="identita">
+      <img src="img/magazzino.svg" alt="">
+      <h2>Gestione Magazzino</h2>
+      <p class="scopo">Magazzino, preventivi e fatture per le piccole imprese di impianti elettrici.</p>
+      <span class="stato pronta">In uso presso le ditte</span>
+      <dl>
+        <dt>Funziona su</dt><dd>Raspberry Pi o un PC Linux della ditta; si usa dal browser da più postazioni</dd>
+        <dt>Lingua</dt><dd>Italiano</dd>
+        <dt>Come si ha</dt><dd>Installato e seguito da DiJo-Soft</dd>
+      </dl>
+    </div>
+    <div class="colonne">
+      <div>
+        <h3>Cosa fa</h3>
+        <ul>
+          <li>Magazzino con armadi, scaffali e posizioni, codici a barre ed etichette.</li>
+          <li>Listini dei fornitori con sconti a cascata: un nuovo listino aggiorna da solo i prezzi.</li>
+          <li>Cataloghi METEL dei produttori con foto, EAN e schede tecniche.</li>
+          <li>Preventivi, DDT, fatture elettroniche e note di credito; DDT e fatture scaricano il magazzino.</li>
+          <li>Clienti privati e ditte con sconti e rincari per categoria.</li>
+          <li>Elenchi in PDF ed Excel, carta intestata, guida in ogni pagina.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cosa lo rende diverso</h3>
+        <ul class="diversa">
+          <li><strong>Pensato per gli elettricisti.</strong> Listini, cataloghi METEL e dichiarazioni di conformità
+            DM 37/2008 con la relazione dei materiali, nello stesso programma.</li>
+          <li><strong>I dati restano in sede.</strong> Niente cloud: tutto sta su una piccola macchina in ufficio.</li>
+          <li><strong>Aggiornamento con un pulsante.</strong> Prima fa una copia del database; se la versione nuova
+            non parte, torna da solo alla precedente.</li>
+          <li><strong>Backup che non si dimenticano.</strong> Automatici su cartella di rete e in locale, solo
+            quando i dati cambiano.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="filasync" style="--colore:#06b6d4">
+  <div class="contenitore">
+    <div class="identita">
+      <img src="img/filasync.svg" alt="">
+      <h2>FilaSync</h2>
+      <p class="scopo">Il magazzino di bobine, filamenti e stampanti per chi stampa in 3D.</p>
+      <span class="stato pronta">Disponibile per Windows, gratuito</span>
+      <dl>
+        <dt>Funziona su</dt><dd>Windows 10 e 11 a 64 bit</dd>
+        <dt>Lingue</dt><dd>Italiano, inglese, francese, tedesco, spagnolo</dd>
+        <dt>Prezzo</dt><dd>Gratuito per uso privato</dd>
+      </dl>
+      <p class="collegamenti"><a class="bottone" href="filasync/">Scopri e scarica</a></p>
+    </div>
+    <div class="colonne">
+      <div>
+        <h3>Cosa fa</h3>
+        <ul>
+          <li>Bobine con peso rimasto, tara, posizione, lotti e fornitori; storico di pesate e consumi.</li>
+          <li>Circa 10.000 filamenti da importare da un catalogo comunitario.</li>
+          <li>Parametri di stampa per ugello, da esportare come preset per Bambu Studio e OrcaSlicer.</li>
+          <li>Catalogo di stampanti con ugelli e unità multimateriale (AMS, CFS, MMU3).</li>
+          <li>Inventario: bobine trovate, mancanti o fuori posto.</li>
+          <li>Consumi e costi per stampante, materiale e produttore; confronto dei prezzi tra fornitori.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cosa lo rende diverso</h3>
+        <ul class="diversa">
+          <li><strong>Collegato alle stampanti Bambu Lab.</strong> In rete locale legge dal vivo temperature,
+            bobine nell'AMS e grammi consumati, e li scala da solo. Legge soltanto, non comanda la stampante.</li>
+          <li><strong>Il telefono come lettore.</strong> Etichette NFC e codici a barre letti dal telefono,
+            abbinato con un QR, o da un lettore USB.</li>
+          <li><strong>Niente account, niente internet.</strong> Funziona in locale e i dati restano a te.</li>
+          <li><strong>Traduzioni modificabili.</strong> Le lingue si correggono e si aggiungono dall'interfaccia.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="kripta" style="--colore:#29394a">
+  <div class="contenitore">
+    <div class="identita">
+      <img src="img/kripta.svg" alt="">
+      <h2>Kripta</h2>
+      <p class="scopo">Il gestore di password per persone e famiglie, senza server di nessuno.</p>
+      <span class="stato invito">In prova, su invito</span>
+      <dl>
+        <dt>Funziona su</dt><dd>Android, Windows e Linux; iPhone e Mac più avanti</dd>
+        <dt>Lingue</dt><dd>Italiano, inglese, spagnolo, francese, tedesco, portoghese</dd>
+        <dt>Prezzo</dt><dd>Gratuito per uso privato</dd>
+      </dl>
+      <p class="collegamenti"><a href="kripta/">Pagina di Kripta</a><a href="kripta/privacy.html#it">Privacy</a></p>
+    </div>
+    <div class="colonne">
+      <div>
+        <h3>Cosa fa</h3>
+        <ul>
+          <li>Accessi, carte, conti, PIN, chiavi SSH e API, reti WiFi, documenti d'identità con foto.</li>
+          <li>Cartelle, etichette, ricerca e generatore di password, anche fatte di parole facili da ricordare.</li>
+          <li>Sblocco con impronta, volto o Windows Hello; blocco automatico e appunti che si cancellano.</li>
+          <li>Sincronizzazione con Dropbox, Google Drive, WebDAV (Nextcloud, NAS) o una cartella.</li>
+          <li>Cassaforti condivise con familiari o colleghi, anche in sola lettura.</li>
+          <li>Carte fedeltà da mostrare alla cassa senza sbloccare l'app.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cosa la rende diversa</h3>
+        <ul class="diversa">
+          <li><strong>Nemmeno noi possiamo leggere i tuoi dati.</strong> Non c'è un server DiJo-Soft: nel tuo
+            cloud va solo la cassaforte cifrata, compresi nomi e indirizzi delle voci.</li>
+          <li><strong>Il testamento digitale.</strong> Le persone che scegli possono aprire la cassaforte solo dopo
+            un certo numero di giorni senza che tu la usi, con una lettera per loro e una busta da stampare.</li>
+          <li><strong>Nessuna porta di servizio.</strong> La password si recupera solo con il tuo foglio di
+            emergenza personale.</li>
+          <li><strong>Non perde modifiche.</strong> Se due dispositivi cambiano la stessa voce, Kripta chiede quale
+            tenere.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="kura" style="--colore:#6e937b">
+  <div class="contenitore">
+    <div class="identita">
+      <img src="img/kura.svg" alt="">
+      <h2>Kura</h2>
+      <p class="scopo">Il libretto della salute tuo e della tua famiglia: visite, esami, medicinali e referti in un
+        posto solo.</p>
+      <span class="stato sviluppo">In sviluppo</span>
+      <dl>
+        <dt>Funzionerà su</dt><dd>Android e Windows, poi Linux</dd>
+        <dt>Lingue</dt><dd>Italiano e inglese</dd>
+      </dl>
+    </div>
+    <div>
+      <div class="colonne">
+        <div>
+          <h3>Cosa fa</h3>
+          <ul>
+            <li>Un libretto per ogni persona della famiglia, gestiti da un solo telefono.</li>
+            <li>Visite ed esami prenotati o fatti, con i documenti collegati.</li>
+            <li>Medicinali con dosi, scorte e promemoria; le dosi prese o saltate restano registrate.</li>
+            <li>Referti da foto, scansione o PDF: i valori vengono letti e mostrati nel tempo.</li>
+            <li>Scheda di emergenza con la terapia in corso.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Cosa la rende diversa</h3>
+          <ul class="diversa">
+            <li><strong>Organizza, non interpreta.</strong> Mette in ordine i tuoi dati; per capirli c'è il medico.</li>
+            <li><strong>Referti letti sul telefono.</strong> I valori vengono estratti senza mandarli a nessuno.</li>
+            <li><strong>Discreta.</strong> Le notifiche non mostrano mai il nome del farmaco né della persona.
+              Nessuna statistica d'uso inviata.</li>
+            <li><strong>Cifrata come Kripta.</strong> Dati sanitari cifrati sul dispositivo, nessun server.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="nota">Kura non è un dispositivo medico e non dà diagnosi.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sostieni-fascia">
+  <div class="contenitore">
+    <div>
+      <h2>FilaSync e Kripta sono gratuiti</h2>
+      <p>Se ti sono utili, una donazione paga il tempo per svilupparli e tenerli aggiornati.</p>
+    </div>
+    <a class="bottone" href="sostieni/">Sostieni DiJo-Soft</a>
+  </div>
+</section>
+</main>
+
+<footer class="piede">
+  <div class="contenitore">
+    <span>DiJo-Soft, Italia</span>
+    <a href="en/" hreflang="en" lang="en">English version</a>
+  </div>
+</footer>
 </body>
 </html>

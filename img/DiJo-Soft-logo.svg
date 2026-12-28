@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00B4DB"/>
+      <stop offset="100%" stop-color="#0052D4"/>
+    </linearGradient>
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="100%" stop-color="#203A43"/>
+    </linearGradient>
+  </defs>
+  <g id="icon">
+    <polyline points="325,110 250,175 325,240" fill="none" stroke="url(#blueGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="475,110 550,175 475,240" fill="none" stroke="url(#blueGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="365" y1="230" x2="435" y2="120" stroke="url(#darkGrad)" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="435" cy="120" r="12" fill="#00B4DB"/>
+    <circle cx="365" cy="230" r="12" fill="#0F2027"/>
+    <circle cx="350" cy="155" r="9" fill="#0052D4"/>
+    <line x1="350" y1="155" x2="395" y2="155" stroke="#0052D4" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="450" cy="195" r="9" fill="#203A43"/>
+    <line x1="405" y1="195" x2="450" y2="195" stroke="#203A43" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="bold" letter-spacing="-1">
+    <tspan fill="#0F2027">Di</tspan><tspan fill="#0072FF">Jo</tspan><tspan fill="#0F2027">-Soft</tspan>
+  </text>
+</svg>

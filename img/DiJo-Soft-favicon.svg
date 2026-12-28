@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00B4DB"/>
+      <stop offset="100%" stop-color="#0052D4"/>
+    </linearGradient>
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="100%" stop-color="#203A43"/>
+    </linearGradient>
+  </defs>
+  <g id="icon">
+    <polyline points="150,145 48,256 150,367" fill="none" stroke="url(#blueGrad)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="362,145 464,256 362,367" fill="none" stroke="url(#blueGrad)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="205" y1="350" x2="307" y2="162" stroke="url(#darkGrad)" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="307" cy="162" r="21" fill="#00B4DB"/>
+    <circle cx="205" cy="350" r="21" fill="#0F2027"/>
+    <circle cx="184" cy="222" r="16" fill="#0052D4"/>
+    <line x1="184" y1="222" x2="248" y2="222" stroke="#0052D4" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="328" cy="290" r="16" fill="#203A43"/>
+    <line x1="264" y1="290" x2="328" y2="290" stroke="#203A43" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>
